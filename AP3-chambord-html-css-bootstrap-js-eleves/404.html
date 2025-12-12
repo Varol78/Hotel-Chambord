@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/bootstrap.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="../css/global.css" />
+    <link rel="icon" href="../img/logo_Hotel_Chambord-ico.png" />
+    <title>404 - Page Non Trouvée | Hôtel Chambord</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        min-height: 100vh;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+        overflow: hidden;
+      }
+      /* Floating animation */
+      @keyframes float {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-20px); }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.6; }
+      }
+      .error-container {
+        text-align: center;
+        background: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(10px);
+        padding: 80px 50px;
+        border-radius: 20px;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        max-width: 700px;
+        width: 100%;
+        animation: slideIn 0.6s ease-out;
+      }
+      @keyframes slideIn {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .error-icon {
+        margin-bottom: 40px;
+        animation: float 3s ease-in-out infinite;
+      }
+      .error-icon svg {
+        max-width: 250px;
+        height: auto;
+        filter: drop-shadow(0 10px 20px rgba(102, 126, 234, 0.3));
+      }
+      .error-title {
+        font-size: 140px;
+        font-weight: 900;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        margin: 0;
+        line-height: 1;
+      }
+      .error-subtitle {
+        font-size: 36px;
+        color: #333;
+        margin: 20px 0;
+        font-weight: 600;
+      }
+      .error-message {
+        font-size: 18px;
+        color: #666;
+        margin: 30px 0;
+        line-height: 1.8;
+      }
+      .error-buttons {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-top: 50px;
+      }
+      .error-btn {
+        padding: 15px 40px;
+        font-size: 16px;
+        border: none;
+        border-radius: 50px;
+        cursor: pointer;
+        text-decoration: none;
+        transition: all 0.3s ease;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+      }
+      .error-btn-primary {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+      }
+      .error-btn-primary:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 15px 35px rgba(102, 126, 234, 0.6);
+      }
+      .error-btn-secondary {
+        background-color: white;
+        color: #667eea;
+        border: 2px solid #667eea;
+      }
+      .error-btn-secondary:hover {
+        background-color: #667eea;
+        color: white;
+        transform: translateY(-3px);
+      }
+      /* Background decoration */
+      .background-shapes {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        z-index: -1;
+      }
+      .shape {
+        position: absolute;
+        opacity: 0.1;
+      }
+      .shape1 {
+        width: 200px;
+        height: 200px;
+        background: white;
+        border-radius: 50%;
+        top: 10%;
+        left: 5%;
+        animation: float 6s ease-in-out infinite;
+      }
+      .shape2 {
+        width: 150px;
+        height: 150px;
+        background: white;
+        border-radius: 50%;
+        bottom: 15%;
+        right: 10%;
+        animation: float 8s ease-in-out infinite;
+      }
+    </style>
+  </head>
+  <body>
+
+    <div class="error-container">
+      <div class="error-icon">
+        <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" style="max-width: 280px; height: auto;">
+          <!-- Lost character with telescope -->
+          <!-- Head -->
+          <circle cx="100" cy="60" r="25" fill="#FFD93D" stroke="#333" stroke-width="2"/>
+          
+          <!-- Face -->
+          <circle cx="92" cy="55" r="3" fill="#333"/>
+          <circle cx="108" cy="55" r="3" fill="#333"/>
+          <path d="M 90 65 Q 100 70 110 65" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round"/>
+          
+          <!-- Body -->
+          <rect x="75" y="90" width="50" height="50" fill="#3498DB" stroke="#333" stroke-width="2" rx="5"/>
+          
+          <!-- Arms -->
+          <line x1="75" y1="110" x2="40" y2="100" stroke="#FFD93D" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="38" cy="100" r="6" fill="#FFD93D" stroke="#333" stroke-width="2"/>
+          
+          <line x1="125" y1="110" x2="180" y2="130" stroke="#FFD93D" stroke-width="4" stroke-linecap="round"/>
+          
+          <!-- Telescope -->
+          <g transform="translate(180, 130)">
+            <ellipse cx="0" cy="0" rx="8" ry="12" fill="#8B4513" stroke="#333" stroke-width="2"/>
+            <rect x="-6" y="-15" width="12" height="8" fill="#8B4513" stroke="#333" stroke-width="2" rx="2"/>
+            <circle cx="0" cy="-18" r="4" fill="none" stroke="#333" stroke-width="2"/>
+          </g>
+          
+          <!-- Legs -->
+          <rect x="85" y="140" width="8" height="30" fill="#FFD93D" stroke="#333" stroke-width="2" rx="2"/>
+          <rect x="107" y="140" width="8" height="30" fill="#FFD93D" stroke="#333" stroke-width="2" rx="2"/>
+          
+          <!-- Shoes -->
+          <ellipse cx="89" cy="172" rx="8" ry="6" fill="#333"/>
+          <ellipse cx="111" cy="172" rx="8" ry="6" fill="#333"/>
+          
+          <!-- Question mark floating -->
+          <text x="220" y="80" font-size="60" font-weight="bold" fill="#FF6B6B" font-family="Arial">?</text>
+          
+          <!-- Stars around (confused) -->
+          <circle cx="160" cy="40" r="3" fill="#FFD93D"/>
+          <circle cx="200" cy="50" r="2.5" fill="#FFD93D"/>
+          <circle cx="220" cy="120" r="2.5" fill="#FFD93D"/>
+          <circle cx="50" cy="50" r="2.5" fill="#FFD93D"/>
+        </svg>
+      </div>
+      <h1 class="error-title">404</h1>
+      <h2 class="error-subtitle">Perdu dans l'Univers Digital</h2>
+      <p class="error-message">
+        Oh non! Nous ne trouvons pas cette page... 🔭<br/>
+        Elle s'est peut-être échappée vers une autre galaxie!
+      </p>
+      <div class="error-buttons">
+        <a href="../index.html" class="error-btn error-btn-primary">
+          🏠 Retourner à l'Accueil
+        </a>
+        <a href="activités.html" class="error-btn error-btn-secondary">
+          🗺️ Explorer les Activités
+        </a>
+      </div>
+    </div>
+
+    <!-- script javascript -->
+    <script src="../js/bootstrap.js"></script>
+    <script src="../js/main.js"></script>
+  </body>
+</html>

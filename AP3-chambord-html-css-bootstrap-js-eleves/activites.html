@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Activités — Hôtel Chambord</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Hôtel Chambord</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navAct">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navAct">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+            <li class="nav-item"><a class="nav-link active" href="activites.html">Activités</a></li>
+            <li class="nav-item"><a class="nav-link" href="reservations.html">Réservations</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container my-5">
+    <h1>Activités</h1>
+    <p class="lead">Découvrez les activités recommandées autour de l'hôtel.</p>
+
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+      <div class="col">
+        <div class="card h-100">
+          <img src="img/activite-chateau.jpg" class="card-img-top img-fluid" alt="Visite du château">
+          <div class="card-body">
+            <h5 class="card-title">Visite du Château</h5>
+            <p class="card-text">Visites guidées et audio-guides disponibles. Découverte historique et culturelle.</p>
+          </div>
+          <div class="card-footer">
+            <a href="reservations.html" class="btn btn-outline-primary">Réserver</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100">
+          <img src="img/activite-velo.jpg" class="card-img-top img-fluid" alt="Balade à vélo">
+          <div class="card-body">
+            <h5 class="card-title">Balades à vélo</h5>
+            <p class="card-text">Location de vélos pour explorer le parc et les alentours.</p>
+          </div>
+          <div class="card-footer">
+            <a href="reservations.html" class="btn btn-outline-primary">Réserver</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100">
+          <img src="img/activite-gastronomie.jpg" class="card-img-top img-fluid" alt="Experience gastronomique">
+          <div class="card-body">
+            <h5 class="card-title">Expérience gastronomique</h5>
+            <p class="card-text">Soirées dégustation et menus régionaux au restaurant de l'hôtel.</p>
+          </div>
+          <div class="card-footer">
+            <a href="reservations.html" class="btn btn-outline-primary">Réserver</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </main>
+
+  <footer class="bg-light py-4">
+    <div class="container text-center small">© Hôtel Chambord</div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
